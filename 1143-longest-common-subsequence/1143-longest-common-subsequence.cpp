@@ -12,7 +12,7 @@ public:
         }
         return ans;
     }
-    int solvemem(string &a, string &b, int i, int j, vector<vector<int>>& dp) {
+    int solvemem(string& a, string& b, int i, int j, vector<vector<int>>& dp) {
         if (i == a.length() || j == b.length()) {
             return 0;
         }
@@ -30,11 +30,28 @@ public:
 
         return dp[i][j];
     }
+    int solvetab(string& a, string& b) {
+        vector<vector<int>> dp(a.length() + 2,
+                               vector<int>(b.length() + 2, 0));
+        for (int i = a.length()-1; i >= 0; i--) {
+            for (int j = b.length()-1; j >= 0; j--) {
+                int ans = 0;
+                if (a[i] == b[j]) {
+                    ans = 1 + dp[i + 1][j + 1];
+                } else {
+                    ans = 0 + max(dp[i][j + 1],
+                                 dp[i + 1][j]);
+                }
+                dp[i][j] = ans;
+            }
+        }
+        return dp[0][0];
+    }
     int longestCommonSubsequence(string text1, string text2) {
         int i = 0;
         int j = 0;
         vector<vector<int>> dp(text1.length(), vector<int>(text2.length(), -1));
 
-        return solvemem(text1, text2, i, j, dp);
+        return solvetab(text1, text2);
     }
 };
