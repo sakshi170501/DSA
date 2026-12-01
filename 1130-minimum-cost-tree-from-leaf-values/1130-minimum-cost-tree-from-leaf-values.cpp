@@ -19,12 +19,12 @@ public:
         return ans;
     }
     int solvemem(vector<int>& arr, map<pair<int, int>, int>& maxi, int left,
-              int right,vector<vector<int>>&dp) {
+                 int right, vector<vector<int>>& dp) {
 
         if (left == right) {
             return 0;
         }
-        if(dp[left][right]!=-1){
+        if (dp[left][right] != -1) {
             return dp[left][right];
         }
 
@@ -33,12 +33,35 @@ public:
         for (int i = left; i < right; i++) {
 
             ans = min(ans, maxi[{left, i}] * maxi[{i + 1, right}] +
-                               solvemem(arr, maxi, left, i,dp) +
-                               solvemem(arr, maxi, i + 1, right,dp));
+                               solvemem(arr, maxi, left, i, dp) +
+                               solvemem(arr, maxi, i + 1, right, dp));
         }
 
-        dp[left][right]=ans;
+        dp[left][right] = ans;
         return dp[left][right];
+    }
+    int solvetab(vector<int>& arr,map<pair<int, int>, int>& maxi) {
+        int n = arr.size();
+        vector<vector<int>> dp(n + 1, vector<int>(n + 1, 0));
+
+        for (int left = n - 1; left >= 0; left--) {
+            for (int right = 0; right <= n - 1; right++) {
+                if (left >= right) {
+                    continue;
+                } else {
+                    int ans = INT_MAX;
+
+                    for (int i = left; i < right; i++) {
+
+                        ans = min(ans, maxi[{left, i}] * maxi[{i + 1, right}] +
+                                           dp[left][i] + dp[i + 1][right]);
+                    }
+
+                    dp[left][right] = ans;
+                }
+            }
+        }
+        return dp[0][n - 1];
     }
 
     int mctFromLeafValues(vector<int>& arr) {
@@ -56,8 +79,8 @@ public:
                 maxi[{i, j}] = max(arr[j], maxi[{i, j - 1}]);
             }
         }
-        vector < vector<int>>dp(n + 1, vector<int>(n + 1, -1));
+        vector<vector<int>> dp(n + 1, vector<int>(n + 1, -1));
 
-        return solvemem(arr, maxi, 0, n - 1, dp);
+        return solvetab(arr, maxi);
     }
 };
