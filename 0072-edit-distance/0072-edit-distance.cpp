@@ -94,13 +94,48 @@ public:
         }
         return dp[0][0];
     }
+        int solvetabSO(string a, string b) {
+        vector<int>curr(b.length()+1,0);
+        vector<int>next(b.length()+1,0);
+
+        for (int j = 0; j <= b.length(); j++) {
+            next[j] = b.length() - j;
+        }
+        
+        for (int i = a.length() - 1; i >= 0; i--) {
+            curr[b.length()]=a.length()-i;
+            for (int j = b.length() - 1; j >= 0; j--) {
+                int ans = 0;
+
+                if (a[i] == b[j]) {
+                    ans = 0 + next[j + 1];
+                } else {
+                    // Insert
+                    int option1 = 1 + curr[j + 1];
+
+                    // Delete
+                    int option2 = 1 + next[j];
+
+                    // Replace
+                    int option3 = 1 + next[j + 1];
+
+                    ans = min(option1, min(option2, option3));
+                }
+                curr[j]=ans;
+            
+            }
+            next=curr;
+
+        }
+        return next[0];
+    }
 
     int minDistance(string& word1, string& word2) {
         int i = 0;
         int j = 0;
         vector<vector<int>> dp(word1.length(), vector<int>(word2.length(), -1));
 
-        int ans = solvetab(word1, word2);
+        int ans = solvetabSO(word1, word2);
 
         return ans;
     }
