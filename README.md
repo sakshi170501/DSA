@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/sakshi170501/DSA/tree/master/0049-group-anagrams) |
 | [0067-add-binary](https://github.com/sakshi170501/DSA/tree/master/0067-add-binary) |
 | [0071-simplify-path](https://github.com/sakshi170501/DSA/tree/master/0071-simplify-path) |
+| [0072-edit-distance](https://github.com/sakshi170501/DSA/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/sakshi170501/DSA/tree/master/0125-valid-palindrome) |
 | [0187-repeated-dna-sequences](https://github.com/sakshi170501/DSA/tree/master/0187-repeated-dna-sequences) |
 | [0208-implement-trie-prefix-tree](https://github.com/sakshi170501/DSA/tree/master/0208-implement-trie-prefix-tree) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/sakshi170501/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0045-jump-game-ii](https://github.com/sakshi170501/DSA/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/sakshi170501/DSA/tree/master/0053-maximum-subarray) |
+| [0072-edit-distance](https://github.com/sakshi170501/DSA/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/sakshi170501/DSA/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/sakshi170501/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0375-guess-number-higher-or-lower-ii](https://github.com/sakshi170501/DSA/tree/master/0375-guess-number-higher-or-lower-ii) |
