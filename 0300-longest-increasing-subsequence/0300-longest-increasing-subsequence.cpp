@@ -45,40 +45,52 @@ public:
         return dp[0][0];
     }
 
-int so(vector<int>& arr) {
-    int n = arr.size();
+    int so(vector<int>& arr) {
+        int n = arr.size();
 
-    vector<int> curr(n + 1, 0);
-    vector<int> next(n + 1, 0);
+        vector<int> curr(n + 1, 0);
+        vector<int> next(n + 1, 0);
 
-    for (int index = n - 1; index >= 0; index--) {
-        for (int prev = index - 1; prev >= -1; prev--) {
+        for (int index = n - 1; index >= 0; index--) {
+            for (int prev = index - 1; prev >= -1; prev--) {
 
-            int include = 0;
+                int include = 0;
 
-            if (prev == -1 || arr[index] > arr[prev]) {
-                include = 1 + next[index + 1];
+                if (prev == -1 || arr[index] > arr[prev]) {
+                    include = 1 + next[index + 1];
+                }
+
+                int exclude = next[prev + 1];
+
+                curr[prev + 1] = max(include, exclude);
             }
 
-            int exclude = next[prev + 1];
-
-            curr[prev + 1] = max(include, exclude);
+            next = curr;
         }
 
-        next = curr;
+        return next[0];
+    }
+    int solveBS(vector<int>&num){
+        vector<int>ans;
+        ans.push_back(num[0]);
+        for(int i=1;i<num.size();i++){
+            if(num[i]>ans.back()){
+                ans.push_back(num[i]);
+            }
+            else{
+                int index=lower_bound(ans.begin(),ans.end(),num[i])-ans.begin();
+                ans[index]=num[i];
+            }
+        }
+        return ans.size();
     }
 
-    return next[0];
-}
-
- 
-   
     int lengthOfLIS(vector<int>& nums) {
         int prev = -1;
         int curr = 0;
         int n = nums.size();
         vector<vector<int>> dp(n + 1, vector<int>(n + 1, -1));
-        int ans = so(nums);
+        int ans = solveBS(nums);
         return ans;
     }
 };
