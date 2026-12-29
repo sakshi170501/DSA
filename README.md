@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/sakshi170501/DSA/tree/master/0134-gas-station) |
 | [0189-rotate-array](https://github.com/sakshi170501/DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/sakshi170501/DSA/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/sakshi170501/DSA/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/sakshi170501/DSA/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/sakshi170501/DSA/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/sakshi170501/DSA/tree/master/0239-sliding-window-maximum) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/sakshi170501/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0200-number-of-islands](https://github.com/sakshi170501/DSA/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/sakshi170501/DSA/tree/master/0240-search-a-2d-matrix-ii) |
 | [1631-path-with-minimum-effort](https://github.com/sakshi170501/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Two Pointers
@@ -316,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/sakshi170501/DSA/tree/master/0110-balanced-binary-tree) |
 | [0112-path-sum](https://github.com/sakshi170501/DSA/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/sakshi170501/DSA/tree/master/0113-path-sum-ii) |
+| [0200-number-of-islands](https://github.com/sakshi170501/DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/sakshi170501/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sakshi170501/DSA/tree/master/0210-course-schedule-ii) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/sakshi170501/DSA/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0102-binary-tree-level-order-traversal](https://github.com/sakshi170501/DSA/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/sakshi170501/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/sakshi170501/DSA/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/sakshi170501/DSA/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/sakshi170501/DSA/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/sakshi170501/DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/sakshi170501/DSA/tree/master/0547-number-of-provinces) |
@@ -553,6 +557,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/sakshi170501/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/sakshi170501/DSA/tree/master/0547-number-of-provinces) |
 | [1631-path-with-minimum-effort](https://github.com/sakshi170501/DSA/tree/master/1631-path-with-minimum-effort) |
 ## Dijkstra's Algorithm
